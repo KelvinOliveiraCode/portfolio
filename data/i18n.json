@@ -2,7 +2,7 @@
   "pt": {
     "nav": { "inicio": "Início", "sobre": "Sobre", "projetos": "Projetos", "certificados": "Certificados" },
     "strip": { "area": "Área", "destaque": "Destaque", "noAr": "no ar" },
-    "hero": { "scroll": "↓ role para ver o detalhe" },
+    "hero": { "scroll": "Role para ver o detalhe" },
     "numeros": {
       "repos": "repositórios públicos, sincronizados com o GitHub",
       "noAr": "projetos com página publicada e funcionando",
@@ -18,8 +18,8 @@
       "stack": "Stack",
       "tamanho": "Tamanho",
       "repositorios": "repositórios",
-      "abrirNoGithub": "abrir no GitHub ↗",
-      "paginaNoAr": "página no ar ↗",
+      "abrirNoGithub": "abrir no GitHub",
+      "paginaNoAr": "página no ar",
       "semDescricao": "Repositório sem descrição: o código está no GitHub.",
       "areas": {
         "dados": "Dados & IA: pipelines em Python, machine learning com scikit-learn e XGBoost, dashboards e agentes com validação anti-alucinação.",
@@ -41,7 +41,7 @@
       "caso": "caso"
     },
     "caso": { "anterior": "anterior", "proximo": "próximo", "papel": "Projeto individual: desenhei a solução, orquestrei os agentes que a implementaram, revisei e mantenho o código." },
-    "certificados": { "verificar": "verificar na DIO ↗", "concluido": "concluído" },
+    "certificados": { "verificar": "verificar na DIO", "concluido": "concluído" },
     "contato": { "convite": "Tenho interesse em oportunidades em IA e agentes, dados, backend, cibersegurança e TI. Se o seu time precisa de alguém que já colocou projeto no ar e mantém tudo rodando, me chame.", "falar": "Falar comigo" },
     "rodape": { "paginas": "Páginas", "contato": "Contato", "direitos": "© 2026 Kelvin Rebelo de Oliveira" },
     "areasNomes": { "dados": "Dados & IA", "backend": "Backend", "web": "Web & Produto", "cyber": "Cibersegurança", "infra": "Redes & Infra", "ti": "TI & Suporte" }
@@ -49,7 +49,7 @@
   "en": {
     "nav": { "inicio": "Home", "sobre": "About", "projetos": "Projects", "certificados": "Certificates" },
     "strip": { "area": "Area", "destaque": "Featured", "noAr": "live" },
-    "hero": { "scroll": "↓ scroll for the detail" },
+    "hero": { "scroll": "Scroll for the detail" },
     "numeros": {
       "repos": "public repositories, synced with GitHub",
       "noAr": "projects with a published, working page",
@@ -65,8 +65,8 @@
       "stack": "Stack",
       "tamanho": "Size",
       "repositorios": "repositories",
-      "abrirNoGithub": "open on GitHub ↗",
-      "paginaNoAr": "live page ↗",
+      "abrirNoGithub": "open on GitHub",
+      "paginaNoAr": "live page",
       "semDescricao": "Repository without a description: the code is on GitHub.",
       "areas": {
         "dados": "Data & AI: Python pipelines, machine learning with scikit-learn and XGBoost, dashboards and agents with anti-hallucination validation.",
@@ -88,7 +88,7 @@
       "caso": "case"
     },
     "caso": { "anterior": "previous", "proximo": "next", "papel": "A one-person project: I designed the solution, orchestrated the AI agents that implement it, and I review and maintain the code." },
-    "certificados": { "verificar": "verify at DIO ↗", "concluido": "completed" },
+    "certificados": { "verificar": "verify at DIO", "concluido": "completed" },
     "contato": { "convite": "I'm interested in opportunities in AI and agents, data, backend, cybersecurity and IT. If your team needs someone who has already put projects live and keeps them running, get in touch.", "falar": "Get in touch" },
     "rodape": { "paginas": "Pages", "contato": "Contact", "direitos": "© 2026 Kelvin Rebelo de Oliveira" },
     "areasNomes": { "dados": "Data & AI", "backend": "Backend", "web": "Web & Product", "cyber": "Cybersecurity", "infra": "Networking & Infra", "ti": "IT & Support" }

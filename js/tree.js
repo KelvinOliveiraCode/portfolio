@@ -65,8 +65,9 @@
     ORDEM.forEach(function (a) { porArea[a].sort(function (x, y) { return x.name.localeCompare(y.name); }); });
 
     var liRaiz = itemNivel(document.createElement('li'), 1);
+    liRaiz.setAttribute('aria-expanded', 'true');
     liRaiz.innerHTML =
-      '<button type="button" class="nodo" aria-expanded="true" data-contexto=\'{"tipo":"raiz"}\'>' + setaSvg() +
+      '<button type="button" class="nodo" data-contexto=\'{"tipo":"raiz"}\'>' + setaSvg() +
         '<span class="marca-nodo">' + esc(DICT.arvore.raizNome) + '</span>' +
         '<span class="tamanho">' + REPOS.total + ' ' + esc(DICT.arvore.repositorios) + '</span>' +
       '</button><ul role="group"></ul>';
@@ -76,8 +77,9 @@
       var itens = porArea[area];
       if (!itens.length) return;
       var liArea = itemNivel(document.createElement('li'), 2);
+      liArea.setAttribute('aria-expanded', 'false');
       liArea.innerHTML =
-        '<button type="button" class="nodo" aria-expanded="false" data-contexto=\'{"tipo":"area","area":' + JSON.stringify(area) + '}\'>' + setaSvg() +
+        '<button type="button" class="nodo" data-contexto=\'{"tipo":"area","area":' + JSON.stringify(area) + '}\'>' + setaSvg() +
           '<span class="marca-nodo">' + esc(DICT.areasNomes[area] || area) + '</span>' +
           '<span class="tamanho">' + contagemOrig[area] + ' ' + esc(DICT.arvore.repositorios) + '</span>' +
         '</button><ul role="group" hidden></ul>';
@@ -134,13 +136,12 @@
   /* --------- expandir/recolher --------- */
 
   function expandir(li, abrir) {
-    var botao = li.querySelector('button.nodo');
     var grp = li.querySelector('[role="group"]');
     if (!grp) return;
     var aberto = grp.hidden === false;
     if (abrir === undefined) abrir = !aberto;
-    if (abrir) { grp.hidden = false; botao.setAttribute('aria-expanded', 'true'); }
-    else { grp.hidden = true; botao.setAttribute('aria-expanded', 'false'); }
+    if (abrir) { grp.hidden = false; li.setAttribute('aria-expanded', 'true'); }
+    else { grp.hidden = true; li.setAttribute('aria-expanded', 'false'); }
   }
 
   function alternar(li) { expandir(li); }
@@ -194,7 +195,7 @@
       titulo = DICT.areasNomes[area] || area;
       tamanho = contagem + ' ' + DICT.arvore.repositorios;
       desc = DICT.arvore.areas[area] || '';
-      links.push({ href: PREFIX + 'projetos/?area=' + area, texto: titulo + ' ↗' });
+      links.push({ href: PREFIX + 'projetos/?area=' + area, texto: titulo });
     } else {
       var nome = cliques.name;
       var repo = (REPOS.repos || []).filter(function (r) { return r.name === nome; })[0] || { name: nome };

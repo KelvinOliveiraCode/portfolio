@@ -98,7 +98,7 @@ function convite() {
   <h2 data-pt="Vamos conversar sobre o seu problema." data-en="Let's talk about your problem.">Vamos conversar sobre o seu problema.</h2>
   <p data-pt="Tenho interesse em oportunidades em IA e agentes, dados, backend, cibersegurança e TI. Se o seu time precisa de alguém que já colocou projeto no ar e mantém tudo rodando, me chame." data-en="I'm interested in opportunities in AI and agents, data, backend, cybersecurity and IT. If your team needs someone who has already put projects live and keeps them running, get in touch.">Tenho interesse em oportunidades em IA e agentes, dados, backend, cibersegurança e TI. Se o seu time precisa de alguém que já colocou projeto no ar e mantém tudo rodando, me chame.</p>
   <div class="acoes">
-    <a class="btn-solido" href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener" data-pt="LinkedIn ↗" data-en="LinkedIn ↗">LinkedIn ↗</a>
+    <a class="btn-solido" href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener" data-pt="LinkedIn" data-en="LinkedIn">LinkedIn</a>
     <a class="btn-linha" href="mailto:kelvinrebelosw@gmail.com">kelvinrebelosw@gmail.com</a>
     <a class="btn-linha" href="https://wa.me/5591986134599" target="_blank" rel="noopener">WhatsApp</a>
     <a class="btn-linha" href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener">GitHub</a>
@@ -137,7 +137,7 @@ function gerarCaso(slug, anterior, proximo) {
     lang ? `<span>${esc(lang)}</span>` : null,
     tamanho ? `<span>${esc(tamanho)}</span>` : null,
     ano ? `<span>${ano}</span>` : null,
-    `<a href="${urlRepo}" target="_blank" rel="noopener">GitHub ↗</a>`
+    `<a href="${urlRepo}" target="_blank" rel="noopener">GitHub</a>`
   ].filter(Boolean).join('<span aria-hidden="true">·</span>');
 
   const numeros = (t.metricasExtras || []).length
@@ -199,6 +199,9 @@ function gerarCaso(slug, anterior, proximo) {
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="${CANON}/projetos/${slug}/">
+<link rel="alternate" hreflang="pt-BR" href="${CANON}/projetos/${slug}/">
+<link rel="alternate" hreflang="en" href="${CANON}/projetos/${slug}/?lang=en">
+<link rel="alternate" hreflang="x-default" href="${CANON}/projetos/${slug}/">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/favicon-180.png">
 
@@ -234,7 +237,7 @@ ${nav('../../')}
 
   <header class="hero">
     <div class="hero-texto">
-      <span class="rotulo eyebrow" data-pt="Caso de estudo · ${esc(areaNome.pt)}" data-en="Case study · ${esc(areaNome.en)}">Caso de estudo · ${esc(areaNome.pt)}</span>${badge ? ' ' + badge : ''}
+      ${badge ? ' ' + badge : ''}
       <h1${attrPtEn(titulo.pt, titulo.en)}>${esc(titulo.pt)}</h1>
       <p class="linha-lead"${attrPtEn(lead.pt, lead.en)}>${esc(lead.pt)}</p>
       <p class="linha-meta">${metaHero}</p>
@@ -245,7 +248,6 @@ ${numeros ? `
   <section class="secao" id="metricas">
     <div class="wrap-interno">
       <div class="secao-cab">
-        <span class="num">01 · <span data-pt="Números" data-en="Numbers">Números</span></span>
         <h2 data-pt="O que os dados mostram." data-en="What the data shows.">O que os dados mostram.</h2>
 
       </div>
@@ -257,7 +259,6 @@ ${numeros}
   <section class="secao" id="entregas">
     <div class="wrap-interno">
       <div class="secao-cab">
-        <span class="num">${numeros ? '02' : '01'} · <span data-pt="O que foi entregue" data-en="What was delivered">O que foi entregue</span></span>
         <h2 data-pt="Entregas nomeadas." data-en="Deliverables, named.">Entregas nomeadas.</h2>
 
       </div>
@@ -269,7 +270,6 @@ ${numeros}
   <section class="secao" id="stack-papel">
     <div class="wrap-interno">
       <div class="secao-cab">
-        <span class="num">${numeros ? '03' : '02'} · <span data-pt="Stack & papel" data-en="Stack & role">Stack &amp; papel</span></span>
         <h2 data-pt="Com o que foi feito." data-en="What it was built with.">Com o que foi feito.</h2>
 
       </div>
@@ -283,7 +283,6 @@ ${numeros}
   <section class="secao" id="explorador">
     <div class="wrap-interno">
       <div class="secao-cab">
-        <span class="num">${numeros ? '04' : '03'} · <span data-pt="No repositório" data-en="In the repository">No repositório</span></span>
         <h2 data-pt="O código por trás do caso." data-en="The code behind the case.">O código por trás do caso.</h2>
         <p class="medida" data-pt="O explorador abaixo abre o GitHub inteiro, com este caso já pré-selecionado." data-en="The explorer below opens the whole GitHub, with this case already selected.">O explorador abaixo abre o GitHub inteiro, com este caso já pré-selecionado.</p>
 
@@ -297,7 +296,7 @@ ${numeros}
             <p${attrPtEn(descRepo.pt, descRepo.en)}>${esc(descRepo.pt)}</p>
           </div>
           <div class="pilha" hidden>${stackChips}</div>
-          <div class="links"><a href="${urlRepo}" target="_blank" rel="noopener" data-pt="abrir no GitHub ↗" data-en="open on GitHub ↗">abrir no GitHub ↗</a></div>
+          <div class="links"><a href="${urlRepo}" target="_blank" rel="noopener" data-pt="abrir no GitHub" data-en="open on GitHub">abrir no GitHub</a></div>
         </aside>
       </div>
     </div>

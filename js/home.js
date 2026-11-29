@@ -31,6 +31,10 @@
       ? repos.total
       : (repos && repos.repos ? repos.repos.length : null);
     seta('num-repos', total);
+    var linhaRepos = document.querySelector('[data-total="repos"]');
+    if (linhaRepos && total != null && linhaRepos.firstChild) {
+      linhaRepos.firstChild.nodeValue = String(total) + ' ';
+    }
 
     seta('num-noar', live && live.pages ? live.pages.length : null);
   });

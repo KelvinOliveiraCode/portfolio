@@ -90,6 +90,23 @@ GitHub Actions (`.github/workflows/deploy.yml`) publishes to GitHub Pages under 
 
 There is no automated test suite (no `package.json`/test framework confirmed). Quality is kept through: source-traced data (data without an origin does not make it in), numbers checked against `repos.json`/certificates, and a minimum 4.5:1 text contrast.
 
+## Review from 29 November 2026
+
+This copy includes the fixes described in `docs/revisao-2026-11-29.md`. Repository counts come from `data/repos.json`, the English version has URLs with `?lang=en`, and `scripts/verificar-site.mjs` checks links, anchors, counts and metadata before deployment.
+
+Run the check with:
+
+```bash
+node scripts/verificar-site.mjs
+```
+
+Serve this copy on another port with:
+
+```bash
+$env:PORT = "8792"
+python scripts/servidor_local.py
+```
+
 ## Technical decisions and trade-offs
 
 - Zero build/framework: a lightweight site, direct to GitHub Pages; the cost is managing routes and i18n by hand.

@@ -95,7 +95,7 @@
     if (live && d) chips.push('<span class="chip no-ar">' + esc(d.projetos.noAr) + '</span>');
     if (eCaso && d) chips.push('<span class="chip case">' + esc(d.projetos.caso) + '</span>');
 
-    var links = '<a class="lnk" href="' + url + '" target="_blank" rel="noopener">GitHub ↗</a>';
+    var links = '<a class="lnk" href="' + url + '" target="_blank" rel="noopener">GitHub</a>';
     if (eCaso) links += '<a class="lnk" href="' + encodeURIComponent(r.name) + '/" data-pt="caso de estudo" data-en="case study">caso de estudo</a>';
     if (live) links += '<a class="lnk" href="' + esc(live) + '" target="_blank" rel="noopener" data-pt="página no ar" data-en="live page">página no ar</a>';
 

@@ -92,6 +92,23 @@ GitHub Actions (`.github/workflows/deploy.yml`) publica em GitHub Pages sob `/po
 
 Não há suíte de testes automatizada (ausência de `package.json`/framework de teste confirmada). A qualidade é mantida por: dados com fonte rastreada (dado sem origem não entra), checagem dos números contra `repos.json`/certificados, e contraste mínimo 4,5:1 em todo texto.
 
+## Revisão de 29/11/2026
+
+Esta cópio inclui a rodada de correções documentada em `docs/revisao-2026-11-29.md`. Os números saem de `data/repos.json`, a versão inglesa tem URLs com `?lang=en`, e o script `scripts/verificar-site.mjs` checa links, âncoras, contagens e metadados antes do deploy.
+
+Para rodar a verificação:
+
+```bash
+node scripts/verificar-site.mjs
+```
+
+Para servir esta cópia em outra porta:
+
+```bash
+$env:PORT = "8792"
+python scripts/servidor_local.py
+```
+
 ## Decisões técnicas e trade-offs
 
 - Zero build/framework: site leve, direto no GitHub Pages; o custo é gerenciar rotas e i18n à mão.

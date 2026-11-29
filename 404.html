@@ -61,14 +61,14 @@
   .nav-links a {
     font-size: 15px; color: rgba(255, 255, 255, 0.82);
     text-decoration: none;
-    padding: 8px 18px; min-height: 34px;
+    padding: 8px 18px; min-height: 44px;
     display: inline-flex; align-items: center;
     border-radius: 999px;
     transition: color 200ms;
   }
   .nav-links a:hover { color: var(--fg); }
   .lang-btn {
-    font-size: 15px; width: 34px; height: 34px;
+    font-size: 15px; width: 44px; height: 44px;
     color: rgba(255, 255, 255, 0.82);
     transition: color 200ms;
   }
@@ -80,13 +80,6 @@
     display: flex; flex-direction: column; justify-content: center;
     padding: 120px max(20px, calc(50% - 596px)) 96px;
   }
-  .rotulo {
-    display: inline-block;
-    font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 24px;
-  }
-  .rotulo b { font-weight: 400; color: var(--fg); }
   h1 {
     font-size: clamp(2.5rem, 5.5vw, 4.25rem);
     font-weight: 500; line-height: 1.03; letter-spacing: -0.04em;
@@ -127,7 +120,7 @@
   @media (max-width: 560px) {
     .nav-bar { top: 12px; padding: 4px; max-width: calc(100vw - 24px); overflow-x: auto; scrollbar-width: none; }
     .nav-bar::-webkit-scrollbar { display: none; }
-    .nav-links a { font-size: 13px; padding: 6px 10px; min-height: 30px; white-space: nowrap; }
+    .nav-links a { font-size: 13px; padding: 6px 10px; min-height: 44px; white-space: nowrap; }
     main { padding-top: 104px; padding-bottom: 64px; }
     .texto { font-size: 1.0625rem; }
   }
@@ -151,7 +144,6 @@
 </nav>
 
 <main id="inicio">
-  <span class="rotulo"><b>404</b> · <span data-pt="página não encontrada" data-en="page not found">página não encontrada</span></span>
   <h1 data-pt="Esta página saiu do ar." data-en="This page is off the air.">Esta página saiu do ar.</h1>
   <p class="texto" data-pt="O link não existe. O portfólio, os projetos e o contato estão na página inicial." data-en="The link does not exist. The portfolio, the projects and the contact details are on the home page.">O link não existe. O portfólio, os projetos e o contato estão na página inicial.</p>
   <div class="acoes">

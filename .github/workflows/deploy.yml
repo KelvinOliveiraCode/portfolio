@@ -45,6 +45,9 @@ jobs:
       - name: Regenerar sitemap.xml
         run: node scripts/gen-sitemap.mjs
 
+      - name: Verificar consistência
+        run: node scripts/verificar-site.mjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

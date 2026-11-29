@@ -27,12 +27,19 @@ function casos() {
 const TODAS = [...PAGINAS, ...casos().map((c) => [c, '0.6', 'monthly'])];
 const hoje = new Date().toISOString().slice(0, 10);
 
-const urls = TODAS.map(([rel, prio, freq]) => {
+const urls = TODAS.flatMap(([rel, prio, freq]) => {
   const loc = rel === 'index.html' ? CANON + '/' : CANON + '/' + rel.replace('index.html', '');
-  return '  <url><loc>' + loc + '</loc><lastmod>' + hoje + '</lastmod><changefreq>' + freq + '</changefreq><priority>' + prio + '</priority></url>';
+  const alternates =
+    '<xhtml:link rel="alternate" hreflang="pt-BR" href="' + loc + '"/>' +
+    '<xhtml:link rel="alternate" hreflang="en" href="' + loc + '?lang=en"/>' +
+    '<xhtml:link rel="alternate" hreflang="x-default" href="' + loc + '"/>';
+  return [
+    '  <url><loc>' + loc + '</loc><lastmod>' + hoje + '</lastmod><changefreq>' + freq + '</changefreq><priority>' + prio + '</priority>' + alternates + '</url>',
+    '  <url><loc>' + loc + '?lang=en</loc><lastmod>' + hoje + '</lastmod><changefreq>' + freq + '</changefreq><priority>' + prio + '</priority>' + alternates + '</url>'
+  ];
 }).join('\n');
 
-const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>\n';
+const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + urls + '\n</urlset>\n';
 
 writeFileSync(join(RAIZ, 'sitemap.xml'), xml);
-console.log('sitemap.xml: ' + TODAS.length + ' URLs geradas');
+console.log('sitemap.xml: ' + (TODAS.length * 2) + ' URLs geradas');

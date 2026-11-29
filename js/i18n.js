@@ -17,6 +17,9 @@
     else if ((navigator.language || '').toLowerCase().indexOf('pt') !== 0) lang = 'en';
   } catch (e) { /* modo privado: segue no padrão */ }
 
+  var pedido = new URLSearchParams(window.location.search).get('lang');
+  if (pedido === 'en' || pedido === 'pt') lang = pedido;
+
   var PREFIX = (document.body.dataset.prefix || '');
 
   // data-<lang>-<sufixo> -> atributo real do elemento. Os sufixos precisam
@@ -34,11 +37,46 @@
     }
   }
 
+  function urlDaPagina() {
+    return window.location.href.split('?')[0].split('#')[0];
+  }
+
+  function urlComIdioma(l) {
+    return l === 'en' ? urlDaPagina() + '?lang=en' : urlDaPagina();
+  }
+
+  function atualizarUrl(l) {
+    var canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.href = urlComIdioma(l);
+    var ogUrl = document.querySelector('meta[property="og:url"]');
+    if (ogUrl) ogUrl.content = urlComIdioma(l);
+    var atual = document.querySelector('link[rel="alternate"][hreflang="' + (l === 'pt' ? 'pt-BR' : 'en') + '"]');
+    if (atual) atual.href = window.location.href.split('#')[0];
+  }
+
+  function garantirAlternates() {
+    var base = urlDaPagina();
+    var pares = [
+      ['pt-BR', base],
+      ['en', base + '?lang=en'],
+      ['x-default', base]
+    ];
+    pares.forEach(function (par) {
+      var seletor = 'link[rel="alternate"][hreflang="' + par[0] + '"]';
+      if (document.querySelector(seletor)) return;
+      var link = document.createElement('link');
+      link.rel = 'alternate';
+      link.hreflang = par[0];
+      link.href = par[1];
+      document.head.appendChild(link);
+    });
+  }
+
   function aplicar(l, inicial) {
     lang = l;
     var mapa = l === 'pt' ? 'pt' : 'en';
 
-    document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en';
+    document.documentElement.lang = l === 'pt' ? 'pt-BR' : 'en-US';
     window.KO_LANG = l;
 
     var els = document.querySelectorAll(
@@ -67,6 +105,7 @@
       btn.setAttribute('aria-label', l === 'pt' ? 'Switch to English' : 'Switch to Portuguese');
     }
     aplicarMeta(mapa);
+    atualizarUrl(l);
 
     if (!inicial) { try { localStorage.setItem(KEY, l); } catch (e) { /* ignora */ } }
 
@@ -87,6 +126,7 @@
 
   function quandoDom() {
     domPronto = true;
+    garantirAlternates();
     var botao = document.getElementById('lang-toggle');
     if (botao) botao.addEventListener('click', alternar);
     talvez();
