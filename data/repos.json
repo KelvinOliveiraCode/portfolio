@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-11-23",
+ "fetchedAt": "2026-12-13",
  "source": "https://api.github.com/users/KelvinOliveiraCode/repos",
- "total": 109,
+ "total": 115,
  "repos": [
   {
    "name": "agente-suporte-bancario-rag",
@@ -225,8 +225,8 @@
    "homepage": "https://kelvinoliveiracode.github.io/cloud4all/",
    "topics": [],
    "created": "2026-10-05T21:16:13Z",
-   "pushed": "2026-11-14T23:14:16Z",
-   "sizeKb": 228,
+   "pushed": "2026-12-10T03:41:44Z",
+   "sizeKb": 428,
    "live": true
   },
   {
@@ -422,6 +422,28 @@
    "live": false
   },
   {
+   "name": "dio-brute-force-medusa",
+   "description": "",
+   "language": null,
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-12T23:12:45Z",
+   "pushed": "2026-12-12T23:12:54Z",
+   "sizeKb": 1,
+   "live": false
+  },
+  {
+   "name": "dio-desafio-guardduty",
+   "description": "",
+   "language": null,
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-12T23:04:32Z",
+   "pushed": "2026-12-12T23:58:30Z",
+   "sizeKb": 2,
+   "live": false
+  },
+  {
    "name": "dio-lab-bia-do-futuro",
    "description": "BIA · Agente financeiro bancário com IA generativa, anti-alucinação em 4 camadas | Banking AI agent with 4-layer anti-hallucination",
    "language": "Python",
@@ -441,6 +463,17 @@
    "created": "2026-07-18T13:29:38Z",
    "pushed": "2026-11-14T23:15:09Z",
    "sizeKb": 70,
+   "live": false
+  },
+  {
+   "name": "dio-malware-python",
+   "description": "",
+   "language": "Python",
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-12T23:18:30Z",
+   "pushed": "2026-12-12T23:18:38Z",
+   "sizeKb": 1,
    "live": false
   },
   {
@@ -629,6 +662,17 @@
    "live": true
   },
   {
+   "name": "guardai-dio-agent",
+   "description": "",
+   "language": "Python",
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-12T23:55:39Z",
+   "pushed": "2026-12-12T23:56:12Z",
+   "sizeKb": 35,
+   "live": false
+  },
+  {
    "name": "helpdesk-tickets",
    "description": "Service desk local: fila, SLA por severidade, inventario e relatorio de desempenho",
    "language": "Python",
@@ -746,8 +790,8 @@
     "typescript"
    ],
    "created": "2026-09-10T14:10:02Z",
-   "pushed": "2026-11-11T20:05:57Z",
-   "sizeKb": 48,
+   "pushed": "2026-11-24T14:33:52Z",
+   "sizeKb": 54,
    "live": true
   },
   {
@@ -841,8 +885,8 @@
     "vanilla-js"
    ],
    "created": "2026-09-06T12:59:42Z",
-   "pushed": "2026-11-16T15:01:03Z",
-   "sizeKb": 16220,
+   "pushed": "2026-12-01T13:23:31Z",
+   "sizeKb": 24170,
    "live": true
   },
   {
@@ -855,6 +899,17 @@
    "pushed": "2026-11-14T23:16:31Z",
    "sizeKb": 3133,
    "live": false
+  },
+  {
+   "name": "kodaros-site",
+   "description": "",
+   "language": "TypeScript",
+   "homepage": "https://kodaros-tau.vercel.app",
+   "topics": [],
+   "created": "2026-12-01T13:25:10Z",
+   "pushed": "2026-12-08T13:00:23Z",
+   "sizeKb": 7217,
+   "live": true
   },
   {
    "name": "lab-backup-recuperacao",
@@ -1070,6 +1125,17 @@
    "live": false
   },
   {
+   "name": "PBuilder",
+   "description": "Construtor de prompts estruturados em um unico arquivo HTML",
+   "language": "HTML",
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-06T00:23:06Z",
+   "pushed": "2026-12-06T23:07:46Z",
+   "sizeKb": 146,
+   "live": false
+  },
+  {
    "name": "pentest-lab-scanner",
    "description": "Scanner de app vulneravel em lab local, com 11 falhas plantadas e deteccao por CWE",
    "language": "Python",
@@ -1145,8 +1211,8 @@
     "vanilla-js"
    ],
    "created": "2026-09-02T19:15:08Z",
-   "pushed": "2026-11-23T15:05:39Z",
-   "sizeKb": 9425,
+   "pushed": "2026-12-13T01:08:06Z",
+   "sizeKb": 9613,
    "live": true
   },
   {
@@ -1306,8 +1372,8 @@
    "homepage": null,
    "topics": [],
    "created": "2026-11-17T21:14:50Z",
-   "pushed": "2026-11-23T21:25:47Z",
-   "sizeKb": 2043,
+   "pushed": "2026-11-26T13:12:41Z",
+   "sizeKb": 2380,
    "live": false
   },
   {
@@ -1317,8 +1383,8 @@
    "homepage": null,
    "topics": [],
    "created": "2026-11-23T14:30:22Z",
-   "pushed": "2026-11-23T23:12:59Z",
-   "sizeKb": 77,
+   "pushed": "2026-11-25T20:13:27Z",
+   "sizeKb": 179,
    "live": false
   },
   {
@@ -1397,8 +1463,8 @@
    "homepage": null,
    "topics": [],
    "created": "2026-11-18T14:47:22Z",
-   "pushed": "2026-11-21T19:35:40Z",
-   "sizeKb": 5740,
+   "pushed": "2026-11-26T14:19:46Z",
+   "sizeKb": 5889,
    "live": false
   },
   {
