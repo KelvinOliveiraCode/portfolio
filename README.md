@@ -21,7 +21,7 @@ Em produção (versão v2). Publicado em <https://kelvinoliveiracode.github.io/p
 - **Explorador em árvore do GitHub** na home, com números rastreados a uma fonte.
 - **Filtro por área e busca** na página de projetos.
 - **11 casos de estudo** gerados por `scripts/gen-case-pages.mjs`.
-- **4 certificados DIO** com link de verificação.
+- **5 certificados DIO** com link de verificação.
 - **i18n PT/EN** (`data/i18n.json`).
 - Direção visual: preto e branco sem acento cromático, planeta de Terra em pontos (canvas 2D) no hero, movimento opcional que respeita `prefers-reduced-motion`, contraste mínimo 4,5:1.
 
