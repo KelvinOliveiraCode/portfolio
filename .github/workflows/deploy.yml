@@ -1,4 +1,9 @@
-name: Deploy to GitHub Pages
+name: Verificar site
+
+# O GitHub Pages publica a partir da branch main (build clássico).
+# Este workflow só valida a consistência do site a cada push;
+# o deploy via Actions foi removido porque falhava nas etapas de
+# permissão do Pages e era redundante com o build da branch.
 
 on:
   push:
@@ -7,27 +12,17 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: verificar-site
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  verificar:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Setup Pages (ativa Pages no repo)
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -47,12 +42,3 @@ jobs:
 
       - name: Verificar consistência
         run: node scripts/verificar-site.mjs
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
