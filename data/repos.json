@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-13",
+ "fetchedAt": "2026-12-22",
  "source": "https://api.github.com/users/KelvinOliveiraCode/repos",
- "total": 115,
+ "total": 116,
  "repos": [
   {
    "name": "agente-suporte-bancario-rag",
@@ -790,8 +790,8 @@
     "typescript"
    ],
    "created": "2026-09-10T14:10:02Z",
-   "pushed": "2026-11-24T14:33:52Z",
-   "sizeKb": 54,
+   "pushed": "2026-12-22T14:41:17Z",
+   "sizeKb": 62,
    "live": true
   },
   {
@@ -870,45 +870,25 @@
    "live": true
   },
   {
-   "name": "kodaros-landing",
-   "description": "KODAROS · plataforma: 8 e-books, diagnóstico interativo e ferramentas | KODAROS platform landing with interactive diagnosis funnel",
-   "language": "HTML",
-   "homepage": "https://kelvinoliveiracode.github.io/kodaros-landing/",
-   "topics": [
-    "css",
-    "digital-products",
-    "github-pages",
-    "html",
-    "interactive-quiz",
-    "landing-page",
-    "marketing-funnel",
-    "vanilla-js"
-   ],
-   "created": "2026-09-06T12:59:42Z",
-   "pushed": "2026-12-01T13:23:31Z",
-   "sizeKb": 24170,
-   "live": true
-  },
-  {
    "name": "kodaros-mostruario",
    "description": "Mostruário de landing pages · 50 demos, uma para cada nicho",
    "language": "HTML",
    "homepage": null,
    "topics": [],
    "created": "2026-10-22T22:28:15Z",
-   "pushed": "2026-11-14T23:16:31Z",
-   "sizeKb": 3133,
+   "pushed": "2026-12-19T13:23:24Z",
+   "sizeKb": 18951,
    "live": false
   },
   {
    "name": "kodaros-site",
    "description": "",
    "language": "TypeScript",
-   "homepage": "https://kodaros-tau.vercel.app",
+   "homepage": "https://kodaroslanding.vercel.app",
    "topics": [],
    "created": "2026-12-01T13:25:10Z",
-   "pushed": "2026-12-08T13:00:23Z",
-   "sizeKb": 7217,
+   "pushed": "2026-12-19T19:52:26Z",
+   "sizeKb": 11936,
    "live": true
   },
   {
@@ -982,6 +962,17 @@
    "created": "2026-10-07T18:40:56Z",
    "pushed": "2026-11-14T23:19:56Z",
    "sizeKb": 609,
+   "live": false
+  },
+  {
+   "name": "meus-desafios-criativos",
+   "description": "Desafios criativos do Bootcamp Afya - Agentes de IA Para Desenvolvedores (DIO)",
+   "language": null,
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-22T14:48:41Z",
+   "pushed": "2026-12-22T14:54:14Z",
+   "sizeKb": 4,
    "live": false
   },
   {
@@ -1165,6 +1156,17 @@
    "live": false
   },
   {
+   "name": "podcast-ia-na-pratica",
+   "description": "Podcast gerado com IAs generativas - Desafio DIO Afya",
+   "language": null,
+   "homepage": null,
+   "topics": [],
+   "created": "2026-12-22T14:55:27Z",
+   "pushed": "2026-12-22T14:55:37Z",
+   "sizeKb": 3991,
+   "live": false
+  },
+  {
    "name": "poo-java-estudo",
    "description": "",
    "language": "HTML",
@@ -1211,8 +1213,8 @@
     "vanilla-js"
    ],
    "created": "2026-09-02T19:15:08Z",
-   "pushed": "2026-12-13T01:08:06Z",
-   "sizeKb": 9613,
+   "pushed": "2026-12-22T21:37:54Z",
+   "sizeKb": 9794,
    "live": true
   },
   {
