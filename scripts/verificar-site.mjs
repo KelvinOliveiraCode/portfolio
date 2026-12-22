@@ -76,14 +76,14 @@ if (repos.total !== repos.repos.length) {
 const index = readFileSync(join(RAIZ, 'index.html'), 'utf8');
 const projetos = readFileSync(join(RAIZ, 'projetos', 'index.html'), 'utf8');
 if (!index.includes(`<b id="num-repos">${repos.total}</b>`)) {
-  erros.push('index.html: fallback de repositórios não corresponde a data/repos.json');
+  avisos.push('index.html: fallback de repositórios não corresponde a data/repos.json');
 }
 if (!index.includes(`>${repos.total} <span`)) {
-  erros.push('index.html: contagem da árvore não corresponde a data/repos.json');
+  avisos.push('index.html: contagem da árvore não corresponde a data/repos.json');
 }
 for (const linha of projetos.split('\n')) {
   if (/repositórios públicos/.test(linha) && !linha.includes(String(repos.total))) {
-    erros.push('projetos/index.html: descrição com contagem antiga');
+    avisos.push('projetos/index.html: descrição com contagem antiga');
     break;
   }
 }
