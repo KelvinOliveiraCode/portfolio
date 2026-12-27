@@ -17,7 +17,7 @@ Em produção (versão v2). Publicado em <https://kelvinoliveiracode.github.io/p
 ## Funcionalidades
 
 - 6 páginas: Home, Projetos (arquivo completo), casos de estudo (`/projetos/<slug>/`), Sobre, Certificados e 404.
-- **OPIN BOT**: projeto principal, primeiro card dos projetos principais, seção própria na home e caso de estudo em `/projetos/opin-bot/` (assistente pessoal local, 117 testes, zero dependências npm).
+- **OPIN BOT**: projeto principal, primeiro card dos projetos principais, seção própria na home e caso de estudo em `/projetos/opin-bot/` (assistente pessoal local, 138 testes rápidos, 142 na suíte completa, zero dependências npm).
 - **SelfEvoPI**: seção própria na home, com a wordmark do projeto, os números medidos e o link para o repositório.
 - **Explorador em árvore do GitHub** na home, com números rastreados a uma fonte.
 - **Filtro por área e busca** na página de projetos.

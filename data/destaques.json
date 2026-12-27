@@ -31,7 +31,7 @@
         { "pt": "Zero dependências npm e interface sem build; escuta só em 127.0.0.1, com acesso remoto por túnel e token.", "en": "Zero npm dependencies and a no-build interface; it listens only on 127.0.0.1, with remote access through a token-protected tunnel." }
       ],
       "metricasExtras": [
-        { "v": "117", "pt": "testes rápidos, sem rede e sem provider", "en": "fast tests, no network and no provider" },
+        { "v": "138", "pt": "testes rápidos, 142 na suíte completa", "en": "fast tests, 142 in the full suite" },
         { "v": "0", "pt": "dependências npm", "en": "npm dependencies" }
       ]
     },

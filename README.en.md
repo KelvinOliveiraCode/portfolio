@@ -17,7 +17,7 @@ In production (v2). Published at <https://kelvinoliveiracode.github.io/portfolio
 ## Features
 
 - 6 pages: Home, Projects (full archive), case studies (`/projetos/<slug>/`), About, Certificates and 404.
-- **OPIN BOT**: main project, first card among the main projects, its own section on the home page and a case study at `/projetos/opin-bot/` (local personal assistant, 117 tests, zero npm dependencies).
+- **OPIN BOT**: main project, first card among the main projects, its own section on the home page and a case study at `/projetos/opin-bot/` (local personal assistant, 138 fast tests, 142 in the full suite, zero npm dependencies).
 - **SelfEvoPI**: its own section on the home page, with the project's wordmark, the measured numbers and the repository link.
 - **GitHub tree explorer** on the home page, with numbers traced to a source.
 - **Area filter and search** on the projects page.
