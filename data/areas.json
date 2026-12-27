@@ -103,6 +103,9 @@
  "etl-vendas-datawarehouse": [
   "dados"
  ],
+ "evolith-site": [
+  "dados"
+ ],
  "excel-para-investimentos": [
   "dados"
  ],
@@ -204,6 +207,9 @@
  ],
  "opencode-browser-chat": [
   "web"
+ ],
+ "opin-bot": [
+  "dados"
  ],
  "organizador-imposto-de-renda": [
   "dados"

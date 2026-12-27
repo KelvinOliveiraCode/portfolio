@@ -1,5 +1,6 @@
 {
   "order": [
+    "opin-bot",
     "javaforge",
     "kodabudget-api",
     "kodapay-api",
@@ -13,6 +14,27 @@
     "kb-search"
   ],
   "textos": {
+    "opin-bot": {
+      "area": "dados",
+      "titulo": { "pt": "OPIN BOT: assistente pessoal local", "en": "OPIN BOT: local personal assistant" },
+      "stack": ["Node", "Pi Coding Agent", "SSE", "Markdown"],
+      "badge": { "pt": "Projeto principal", "en": "Main project" },
+      "oQue": {
+        "pt": "Abstração: um daemon local com interface web própria que organiza conversa, memória, metas e aprovações em volta de um agente, sem sair da minha máquina.",
+        "en": "The abstraction: a local daemon with its own web interface that organizes conversation, memory, goals and approvals around an agent, without leaving my machine."
+      },
+      "entregas": [
+        { "pt": "Aprovações com regras permanentes e auditoria: nada externo acontece sem decisão registrada.", "en": "Approvals with permanent rules and an audit log: nothing external happens without a recorded decision." },
+        { "pt": "Metas em background com formato fechado e validação: resposta inválida do modelo não vira ação.", "en": "Background goals with a closed format and validation: an invalid model reply never becomes an action." },
+        { "pt": "Memória em Markdown editável à mão, com busca, histórico de versões e restauração.", "en": "Markdown memory editable by hand, with search, version history and restore." },
+        { "pt": "Pesquisa de fundo somente leitura, rotinas, especialistas, notícias diárias, teto diário de custo e fallback de modelos.", "en": "Read-only background research, routines, experts, daily news, a daily cost cap and model fallbacks." },
+        { "pt": "Zero dependências npm e interface sem build; escuta só em 127.0.0.1, com acesso remoto por túnel e token.", "en": "Zero npm dependencies and a no-build interface; it listens only on 127.0.0.1, with remote access through a token-protected tunnel." }
+      ],
+      "metricasExtras": [
+        { "v": "117", "pt": "testes rápidos, sem rede e sem provider", "en": "fast tests, no network and no provider" },
+        { "v": "0", "pt": "dependências npm", "en": "npm dependencies" }
+      ]
+    },
     "javaforge": {
       "area": "backend",
       "titulo": { "pt": "JavaForge: construtor visual de Swing", "en": "JavaForge: visual Swing builder" },

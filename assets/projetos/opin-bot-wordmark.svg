@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 450 96" width="450" height="96" role="img" aria-label="OPIN BOT">
+  <title>OPIN BOT</title>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse transform="translate(18 0)" cx="22" cy="36" rx="20" ry="34"/>
+    <path transform="translate(70 0)" d="M4 72 V0 H22 Q42 0 42 18 Q42 36 22 36 H4"/>
+    <path transform="translate(122 0)" d="M6 0 H38 M22 0 V72 M6 72 H38"/>
+    <path transform="translate(174 0)" d="M4 72 V0 L40 72 V0"/>
+    <path transform="translate(246 0)" d="M4 72 V0 H22 Q40 0 40 17 Q40 34 22 35 H4 M4 35 H24 Q42 35 42 53 Q42 72 24 72 H4"/>
+    <ellipse transform="translate(298 0)" cx="22" cy="36" rx="20" ry="34"/>
+    <path transform="translate(350 0)" d="M2 0 H42 M22 0 V72"/>
+  </g>
+</svg>
