@@ -4,7 +4,7 @@
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](#) [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#) [![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#) [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Deployed-222?style=flat-square&logo=githubpages)](#) [![PT/EN](https://img.shields.io/badge/i18n-PT%2FEN-4AA8E0?style=flat-square)](#)
 
-Portfólio multipágina de **Kelvin Oliveira**, HTML/CSS/JS puros, sem build, em português e inglês.
+Portfólio multipágina de **Kelvin Oliveira** em português e inglês. A versão atual é um app React em `app-src/`, buildado com Vite e publicado como páginas estáticas por rota nos endereços históricos do site.
 
 ## O que é
 
@@ -12,7 +12,7 @@ Site de portfólio que apresenta os projetos, números e competências de Kelvin
 
 ## Status
 
-Em produção (versão v2). Publicado em <https://kelvinoliveiracode.github.io/portfolio/> (HTTP 200 verificado). Deploy automático via GitHub Actions.
+Em produção (versão v3, refatoração com dither, globo com arcos do Pará às capitais, escuro principal e claro completo). Publicado em <https://kelvinoliveiracode.github.io/portfolio/> (HTTP 200 verificado). Deploy automático via GitHub Actions.
 
 ## Funcionalidades
 
@@ -28,7 +28,7 @@ Em produção (versão v2). Publicado em <https://kelvinoliveiracode.github.io/p
 
 ## Arquitetura
 
-Site estático composto por `index.html` + CSS modular (`tokens.css`, `site.css`, `paginas.css`) + JS por página (home, efeitos, i18n, tree, et al.). Os dados vêm de `data/*.json`; um pipeline no deploy sincroniza os repositórios e regenera as páginas de caso.
+Código em `app-src/` (React + Vite + Tailwind). Build: `cd app-src && npm install --legacy-peer-deps && npm run build`, depois `python3 scripts/gerar-paginas.py app-src/dist` gera um `index.html` por rota com meta própria e o `sitemap.xml`. Os dados reais de repositórios e áreas ficam em `data/*.json` e alimentam o explorador dos 118 repositórios; `scripts/verificar-site.mjs` confere páginas, links e metadados.
 
 ```mermaid
 flowchart LR

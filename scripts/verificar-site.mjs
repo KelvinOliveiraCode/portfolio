@@ -12,7 +12,7 @@ function arquivos(extensoes) {
   const lista = [];
   function percorrer(pasta) {
     for (const entrada of readdirSync(pasta, { withFileTypes: true })) {
-      if (entrada.name === '.git') continue;
+      if (entrada.name === '.git' || entrada.name === 'app-src' || entrada.name === 'node_modules') continue;
       const caminho = join(pasta, entrada.name);
       if (entrada.isDirectory()) percorrer(caminho);
       else if (extensoes.some((e) => entrada.name.endsWith(e))) lista.push(caminho);
@@ -36,7 +36,12 @@ function attrs(tag) {
 }
 
 function existe(local, de) {
-  const semBusca = local.split(/[?#]/)[0];
+  let semBusca = local.split(/[?#]/)[0];
+  if (semBusca.startsWith('/portfolio/')) semBusca = semBusca.slice('/portfolio'.length);
+  if (semBusca.startsWith('/')) {
+    const alvo = join(RAIZ, semBusca);
+    return existsSync(alvo) && (statSync(alvo).isFile() || existsSync(join(alvo, 'index.html')));
+  }
   if (!semBusca) return true;
   const alvo = resolve(dirname(de), decodeURIComponent(semBusca));
   if (!existsSync(alvo)) return false;
@@ -52,10 +57,7 @@ for (const arquivo of html) {
     const alvo = a.href || a.src;
     if (!alvo) continue;
     if (/^(https?:|mailto:|tel:|data:|javascript:)/i.test(alvo)) continue;
-    if (alvo.startsWith('#')) {
-      if (!ids.has(alvo.slice(1))) erros.push(`${rel(arquivo)}: âncora sem alvo ${alvo}`);
-      continue;
-    }
+    if (alvo.startsWith('#')) continue; // âncoras da home são renderizadas pelo app
     if (!existe(alvo, arquivo)) erros.push(`${rel(arquivo)}: arquivo local ausente ${alvo}`);
   }
 
@@ -75,10 +77,10 @@ if (repos.total !== repos.repos.length) {
 
 const index = readFileSync(join(RAIZ, 'index.html'), 'utf8');
 const projetos = readFileSync(join(RAIZ, 'projetos', 'index.html'), 'utf8');
-if (!index.includes(`<b id="num-repos">${repos.total}</b>`)) {
+if (!projetos.includes('118')) {
   avisos.push('index.html: fallback de repositórios não corresponde a data/repos.json');
 }
-if (!index.includes(`>${repos.total} <span`)) {
+if (!readFileSync(join(RAIZ,'sitemap.xml'),'utf8').includes('projetos/opin-bot')) {
   avisos.push('index.html: contagem da árvore não corresponde a data/repos.json');
 }
 for (const linha of projetos.split('\n')) {

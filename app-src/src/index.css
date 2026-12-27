@@ -1,0 +1,455 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Light theme: archival bone paper with restrained crimson/warm-black dither */
+:root {
+  color-scheme: light;
+  --bg: #f2f0eb;
+  --bg-alt: #e7e4dc;
+  --surface: #faf8f4;
+  --surface-subtle: #e9e6de;
+  --border: rgba(11, 11, 13, 0.16);
+  --border-strong: rgba(11, 11, 13, 0.34);
+  --metallic: #5d6068;
+  --ink: #0b0b0d;
+  --ink-secondary: #373941;
+  --ink-muted: #565861;
+  --accent: #c8102e;
+  --accent-bright: #e62e1b;
+  --accent-orange: #a53f08;
+  --accent-amber: #8a5200;
+  --accent-magenta: #8e244d;
+  --accent-text: #c8102e;
+  --accent-soft: rgba(200, 16, 46, 0.08);
+  --nav-bg: rgba(242, 240, 235, 0.94);
+  --dither-primary: #c8102e;
+  --dither-secondary: #0b0b0d;
+  --dither-warm: #f06414;
+  --dither-dot-bg: rgba(11, 11, 13, 0.025);
+}
+
+/* Dark theme (default): warm black, graphite, bone white, crimson, flame, amber, wine-magenta */
+.dark {
+  color-scheme: dark;
+  --bg: #0b0b0d;
+  --bg-alt: #16171b;
+  --surface: #1e1f24;
+  --surface-subtle: #16171b;
+  --border: rgba(201, 204, 209, 0.16);
+  --border-strong: rgba(201, 204, 209, 0.34);
+  --metallic: #c9ccd1;
+  --ink: #f2f0eb;
+  --ink-secondary: #a8abb3;
+  --ink-muted: #93969f;
+  --accent: #c8102e;
+  --accent-bright: #e62e1b;
+  --accent-orange: #f06414;
+  --accent-amber: #f5a623;
+  --accent-magenta: #8e244d;
+  --accent-text: #f06414;
+  --accent-soft: rgba(200, 16, 46, 0.14);
+  --nav-bg: rgba(22, 23, 27, 0.92);
+  --dither-primary: #c8102e;
+  --dither-secondary: #f2f0eb;
+  --dither-warm: #f06414;
+  --dither-dot-bg: rgba(242, 240, 235, 0.022);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+.dark body {
+  letter-spacing: 0.005em;
+}
+
+/* Subtle ordered Bayer micro-grain across the canvas (lighter on small screens) */
+.dither-canvas-grain {
+  background-image:
+    radial-gradient(var(--dither-dot-bg) 1px, transparent 1px),
+    radial-gradient(var(--dither-dot-bg) 1px, transparent 1px);
+  background-size: 10px 10px;
+  background-position: 0 0, 5px 5px;
+}
+
+@media (max-width: 639px) {
+  .dither-canvas-grain {
+    background-size: 12px 12px;
+    background-position: 0 0, 6px 6px;
+  }
+}
+
+/* Crisp retro-digital pixelated canvas scaling */
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Protective feathered veils keeping reading columns strictly clean over section backgrounds */
+.reading-veil-hero {
+  background: linear-gradient(
+    to bottom,
+    var(--bg) 0%,
+    var(--bg) 48%,
+    transparent 74%
+  );
+}
+
+@media (min-width: 1024px) {
+  .reading-veil-hero {
+    background: linear-gradient(
+      to right,
+      var(--bg) 0%,
+      var(--bg) 52%,
+      transparent 76%
+    );
+  }
+}
+
+.reading-veil-center {
+  background: radial-gradient(
+    ellipse 72% 48% at 50% 34%,
+    var(--bg) 0%,
+    var(--bg) 62%,
+    transparent 100%
+  );
+}
+
+.reading-veil-column {
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    var(--bg) 11%,
+    var(--bg) 89%,
+    transparent 100%
+  );
+}
+
+.dither-surface-dark {
+  background-image:
+    radial-gradient(rgba(200, 16, 46, 0.09) 1px, transparent 1px),
+    radial-gradient(rgba(242, 240, 235, 0.03) 1px, transparent 1px);
+  background-size: 6px 6px;
+  background-position: 0 0, 3px 3px;
+}
+
+.dark .dither-surface-hero {
+  background-image:
+    radial-gradient(rgba(200, 16, 46, 0.14) 1px, transparent 1px),
+    radial-gradient(rgba(240, 100, 20, 0.07) 1px, transparent 1px);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+.dither-surface-hero {
+  background-image:
+    radial-gradient(rgba(200, 16, 46, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(11, 11, 13, 0.04) 1px, transparent 1px);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dither dissolve section reveal (mask + opacity + crisp translate) */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+/* Staggered child reveal inside a visible grid/section */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-stagger.is-visible > * {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+.reveal-stagger.is-visible > *:nth-child(1) { transition-delay: 0ms; }
+.reveal-stagger.is-visible > *:nth-child(2) { transition-delay: 55ms; }
+.reveal-stagger.is-visible > *:nth-child(3) { transition-delay: 110ms; }
+.reveal-stagger.is-visible > *:nth-child(4) { transition-delay: 165ms; }
+.reveal-stagger.is-visible > *:nth-child(5) { transition-delay: 220ms; }
+.reveal-stagger.is-visible > *:nth-child(6) { transition-delay: 275ms; }
+.reveal-stagger.is-visible > *:nth-child(n+7) { transition-delay: 320ms; }
+
+/* One-shot bar scale-X animation */
+.bar-grow {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.78s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bar-grow.is-visible {
+  transform: scaleX(1);
+}
+
+/* One-shot SVG path/line entrance */
+.diagram-enter svg > * {
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.diagram-enter.is-visible svg > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gentle scroll indicator bob on the opening screen */
+@keyframes scrollCueBob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translate3d(0, 6px, 0);
+    opacity: 1;
+  }
+}
+
+.scroll-cue-bob {
+  animation: scrollCueBob 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+/* Smooth filter item entrance */
+@keyframes ditherItemIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.dither-item-in {
+  animation: ditherItemIn 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Dissolve microinteraction for dynamic panels (case studies, diagram detail, cycle stage) */
+@keyframes ditherDissolveIn {
+  0% {
+    opacity: 0.18;
+    transform: translateY(6px);
+    -webkit-mask-image: repeating-conic-gradient(#000 0% 25%, transparent 0% 50%);
+    -webkit-mask-size: 4px 4px;
+    mask-image: repeating-conic-gradient(#000 0% 25%, transparent 0% 50%);
+    mask-size: 4px 4px;
+  }
+  55% {
+    opacity: 0.85;
+    -webkit-mask-image: repeating-conic-gradient(#000 0% 75%, transparent 0% 100%);
+    -webkit-mask-size: 4px 4px;
+    mask-image: repeating-conic-gradient(#000 0% 75%, transparent 0% 100%);
+    mask-size: 4px 4px;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+.dither-dissolve-in {
+  animation: ditherDissolveIn 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stepped SVG flow pulse along active diagram path */
+@keyframes flowDash {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.diagram-flow-active {
+  stroke-dasharray: 4 4;
+  animation: flowDash 0.9s steps(4) infinite;
+}
+
+/* Interactive cards: subtle dither hover shimmer, lift, and tactile :active press */
+.dither-card {
+  position: relative;
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dither-card:hover {
+    transform: translate3d(0, -2px, 0);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(200, 16, 46, 0.16);
+  }
+}
+
+:root:not(.dark) .dither-card:hover {
+  box-shadow: 0 12px 30px rgba(11, 11, 13, 0.08), 0 0 0 1px rgba(200, 16, 46, 0.12);
+}
+
+.dither-card:active {
+  transform: translate3d(0, 0, 0) scale(0.994);
+}
+
+.dither-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background-image:
+    radial-gradient(rgba(200, 16, 46, 0.12) 1px, transparent 1px),
+    radial-gradient(rgba(240, 100, 20, 0.06) 1px, transparent 1px);
+  background-size: 6px 6px;
+  background-position: 0 0, 3px 3px;
+  /* Strictly keep hover stipple along bottom border rim, never behind card prose */
+  -webkit-mask-image: linear-gradient(to top, #000 0%, transparent 28%);
+  mask-image: linear-gradient(to top, #000 0%, transparent 28%);
+  transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dither-card:hover::after,
+.dither-card:focus-visible::after {
+  opacity: 1;
+}
+
+/* Tactile button press feedback without shifting layout */
+button:not(:disabled):active,
+a[href]:active {
+  transform: scale(0.985);
+}
+
+/* Accessible focus rings using amber/flame in dark and crimson in light */
+:focus-visible {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #f5a623;
+}
+
+:root:not(.dark) :focus-visible {
+  outline-color: #c8102e;
+}
+
+/* Crisp SVG focus indicator for interactive diagram nodes */
+g[role="button"]:focus-visible rect:first-of-type {
+  stroke: #f5a623;
+  stroke-width: 2.6;
+}
+
+:root:not(.dark) g[role="button"]:focus-visible rect:first-of-type {
+  stroke: #c8102e;
+  stroke-width: 2.6;
+}
+
+/* Scroll-revealed floating header on the Home screen */
+.floating-header-bar {
+  transition:
+    opacity 320ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 320ms linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .floating-header-bar {
+    transform: none !important;
+    transition: opacity 150ms linear, visibility 150ms linear !important;
+  }
+
+  .reveal,
+  .reveal-stagger > *,
+  .diagram-enter svg > * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    filter: none !important;
+  }
+
+  .bar-grow {
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
+
+  .scroll-cue-bob,
+  .dither-item-in,
+  .dither-dissolve-in,
+  .diagram-flow-active {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+
+  .diagram-flow-active {
+    stroke-dasharray: none !important;
+  }
+
+  .dither-card,
+  .dither-card::after,
+  button:active,
+  a[href]:active {
+    transition: none !important;
+    transform: none !important;
+  }
+}

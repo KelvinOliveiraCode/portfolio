@@ -1,334 +1,121 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-pt-content="Sobre · Kelvin Oliveira" data-en-content="About · Kelvin Oliveira">Sobre · Kelvin Oliveira</title>
-<meta name="description" content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega."
-      data-pt-content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega."
-      data-en-content="About Kelvin Oliveira: AI Systems Engineer studying Computer Science at IFPA and Systems Analysis at Uniasselvi. Background, nine skill layers and how agents are orchestrated in each delivery.">
-<meta name="author" content="Kelvin Rebelo de Oliveira">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
-<link rel="me" href="https://github.com/KelvinOliveiraCode">
-<link rel="me" href="https://www.linkedin.com/in/kelvin-oliveira-code/">
-<link rel="canonical" href="https://kelvinoliveiracode.github.io/portfolio/sobre/">
-<link rel="alternate" hreflang="pt-BR" href="https://kelvinoliveiracode.github.io/portfolio/sobre/">
-<link rel="alternate" hreflang="en" href="https://kelvinoliveiracode.github.io/portfolio/sobre/?lang=en">
-<link rel="alternate" hreflang="x-default" href="https://kelvinoliveiracode.github.io/portfolio/sobre/">
-<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
-<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<!doctype html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre: Kelvin Oliveira</title>
+    <meta
+      name="description"
+      content="Formação, metodologia de engenharia e trajetória de Kelvin Oliveira em inteligência artificial e automação."
+    />
+    <meta name="theme-color" content="#0B0B0D" />
+    <link rel="icon" type="image/svg+xml" href="/portfolio/favicon.svg" />
 
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sobre · Kelvin Oliveira" data-pt-content="Sobre · Kelvin Oliveira" data-en-content="About · Kelvin Oliveira">
-<meta property="og:description" content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega." data-pt-content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega." data-en-content="About Kelvin Oliveira: AI Systems Engineer studying Computer Science at IFPA and Systems Analysis at Uniasselvi. Background, nine skill layers and how agents are orchestrated in each delivery.">
-<meta property="og:url" content="https://kelvinoliveiracode.github.io/portfolio/sobre/">
-<meta property="og:image" content="https://kelvinoliveiracode.github.io/portfolio/assets/gravura-poster.jpg">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
-<meta property="og:locale" content="pt_BR" data-pt-content="pt_BR" data-en-content="en_US">
-<meta property="og:locale:alternate" content="en_US" data-pt-content="en_US" data-en-content="pt_BR">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kelvinoliveiracode.github.io/portfolio/assets/gravura-poster.jpg">
-<meta name="twitter:title" content="Sobre · Kelvin Oliveira" data-pt-content="Sobre · Kelvin Oliveira" data-en-content="About · Kelvin Oliveira">
-<meta name="twitter:description" content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega." data-pt-content="Sobre Kelvin Oliveira: Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi. Trajetória, nove camadas de competência e como orquestra agentes em cada entrega." data-en-content="About Kelvin Oliveira: AI Systems Engineer studying Computer Science at IFPA and Systems Analysis at Uniasselvi. Background, nine skill layers and how agents are orchestrated in each delivery.">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kelvin Oliveira" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Sobre: Kelvin Oliveira" />
+    <meta
+      property="og:description"
+      content="Formação, metodologia de engenharia e trajetória de Kelvin Oliveira em inteligência artificial e automação."
+    />
+    <meta property="og:image" content="https://kelvinoliveiracode.github.io/portfolio/assets/og/kodaros.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:url" content="https://kelvinoliveiracode.github.io/portfolio/sobre/" />
+    <link id="canonical-url" rel="canonical" href="https://kelvinoliveiracode.github.io/portfolio/sobre/" />
+    <meta property="og:image:alt" content="Esfera em dither ordenado vermelho e branco osso sobre fundo preto quente" />
 
-<link rel="stylesheet" href="../css/tokens.css">
-<link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/animacoes.css">
-<link rel="stylesheet" href="../css/paginas.css">
-<script type="application/ld+json" data-pt-ld='{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://kelvinoliveiracode.github.io/portfolio/sobre/","url":"https://kelvinoliveiracode.github.io/portfolio/sobre/","name":"Kelvin Oliveira: sobre, trajetória e competências","description":"Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi: trajetória, nove camadas de competência e o papel de orquestração de agentes em cada entrega.","inLanguage":"pt-BR","mainEntity":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"about":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"isPartOf":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#site"}}'
-data-en-ld='{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://kelvinoliveiracode.github.io/portfolio/sobre/","url":"https://kelvinoliveiracode.github.io/portfolio/sobre/","name":"Kelvin Oliveira: about, background and skills","description":"AI Systems Engineer studying Computer Science at IFPA and Systems Analysis at Uniasselvi: background, nine skill layers and the role of agent orchestration in each delivery.","inLanguage":"en","mainEntity":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"about":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"isPartOf":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#site"}}'>{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://kelvinoliveiracode.github.io/portfolio/sobre/","url":"https://kelvinoliveiracode.github.io/portfolio/sobre/","name":"Kelvin Oliveira: sobre, trajetória e competências","description":"Engenheiro de Sistemas de IA cursando Ciência da Computação no IFPA e ADS na Uniasselvi: trajetória, nove camadas de competência e o papel de orquestração de agentes em cada entrega.","inLanguage":"pt-BR","mainEntity":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"about":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#pessoa"},"isPartOf":{"@id":"https://kelvinoliveiracode.github.io/portfolio/#site"}}</script>
-</head>
-<body data-prefix="../">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@KelvinOlidev" />
+    <meta name="twitter:creator" content="@KelvinOlidev" />
+    <meta name="twitter:title" content="Sobre: Kelvin Oliveira" />
+    <meta
+      name="twitter:description"
+      content="Formação, metodologia de engenharia e trajetória de Kelvin Oliveira em inteligência artificial e automação."
+    />
+    <meta name="twitter:image" content="https://kelvinoliveiracode.github.io/portfolio/assets/og/kodaros.jpg" />
 
-<a class="skip" href="#inicio" data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</a>
+    <!-- Schema.org Person structured data -->
+    <script id="person-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Kelvin Oliveira",
+        "jobTitle": "Engenheiro de Sistemas de IA",
+        "email": "mailto:kelvinrebelosw@gmail.com",
+        "telephone": "+55-91-98613-4599",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ananindeua",
+          "addressRegion": "PA",
+          "addressCountry": "BR"
+        },
+        "knowsLanguage": ["pt-BR", "en"],
+        "sameAs": [
+          "https://github.com/KelvinOliveiraCode",
+          "https://www.linkedin.com/in/kelvin-oliveira-code",
+          "https://x.com/KelvinOlidev"
+        ],
+        "hasPart": [
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "OPIN BOT",
+            "codeRepository": "https://github.com/KelvinOliveiraCode/opin-bot",
+            "description": "Assistente pessoal local com daemon Node.js sem dependências npm, memória em Markdown, aprovações e 138 testes rápidos, 142 na suíte completa."
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "name": "SelfEvoPI",
+            "description": "Harness de agente de código autoevolutivo versão 2.0.0 com zero dependências e 1.303 testes."
+          },
+          {
+            "@type": "WebSite",
+            "name": "Kodaros",
+            "description": "Agentes de IA, bots de WhatsApp, sites, sistemas e automações com 53 ferramentas e 50 demos."
+          },
+          {
+            "@type": "WebSite",
+            "name": "Cloud4All Brasil",
+            "description": "Atlas aberto da nuvem com 145 serviços de 16 provedores apresentado no XV CONNEPI 2026."
+          },
+          {
+            "@type": "WebSite",
+            "name": "Evolith",
+            "url": "https://evolith-roan.vercel.app",
+            "description": "Evolith, o habitat nativo dos agentes de fronteira. Preview previsto para janeiro/fevereiro de 2027."
+          }
+        ]
+      }
+    </script>
 
-<div id="faixa-destaques" class="topo-strip" aria-label="Destaques" data-pt-aria="Destaques" data-en-aria="Featured work"></div>
-
-<div class="grao" aria-hidden="true"></div>
-
-<nav class="nav-bar" aria-label="Navegação principal" data-pt-aria="Navegação principal" data-en-aria="Main navigation">
-  <ul class="nav-links">
-    <li><a href="../index.html" data-pt="Início" data-en="Home">Início</a></li>
-    <li><a href="index.html" aria-current="page" data-pt="Sobre" data-en="About">Sobre</a></li>
-    <li><a href="../projetos/" data-pt="Projetos" data-en="Projects">Projetos</a></li>
-    <li><a href="../certificados/" data-pt="Certificados" data-en="Certificates">Certificados</a></li>
-  </ul>
-  <div class="nav-end">
-    <a class="ico" href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener" aria-label="GitHub de Kelvin Oliveira" data-pt-aria="GitHub de Kelvin Oliveira" data-en-aria="Kelvin Oliveira's GitHub">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.7.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.6-3.9-1.6-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.3.5 12 .5z"/></svg>
-    </a>
-    <a class="ico" href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener" aria-label="LinkedIn de Kelvin Oliveira" data-pt-aria="LinkedIn de Kelvin Oliveira" data-en-aria="Kelvin Oliveira's LinkedIn">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3-1.9 0-2.2 1.4-2.2 2.9v5.7H9.2V9h3.4v1.6c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.6v6.1zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.4H3.5V9h3.6v11.4z"/></svg>
-    </a>
-    <button id="lang-toggle" class="lang-btn" type="button" aria-live="polite">EN</button>
-  </div>
-</nav>
-
-<main id="inicio">
-
-  <header class="hero">
-    <div class="hero-texto">
-
-        <h1 data-pt="Uma pessoa, do &lt;em&gt;repositório&lt;/em&gt; ao deploy." data-en="One person, from &lt;em&gt;repository&lt;/em&gt; to deploy.">Uma pessoa, do <em>repositório</em> ao deploy.</h1>
-        <p class="linha-lead" data-pt="Engenheiro de Sistemas de IA: Workflows Agênticos e Arquitetura Multiagente aplicados à criação e ao desenvolvimento de softwares, sites, sistemas, infraestrutura, cibersegurança, dados, backend e redes. Cursando Ciência da Computação no IFPA e Análise e Desenvolvimento de Sistemas na Uniasselvi." data-en="AI Systems Engineer: Agentic Workflows and Multi-Agent Architecture applied to building and developing software, websites, systems, infrastructure, cybersecurity, data, backend and networks. Studying Computer Science at IFPA and Systems Analysis and Development at Uniasselvi.">Engenheiro de Sistemas de IA: Workflows Agênticos e Arquitetura Multiagente aplicados à criação e ao desenvolvimento de softwares, sites, sistemas, infraestrutura, cibersegurança, dados, backend e redes. Cursando Ciência da Computação no IFPA e Análise e Desenvolvimento de Sistemas na Uniasselvi.</p>
-        <p class="linha-meta">
-          <span data-pt="Ciência da Computação no IFPA, em andamento" data-en="Computer Science at IFPA, in progress">Ciência da Computação no IFPA, em andamento</span>
-          <span aria-hidden="true">·</span>
-          <span data-pt="ADS na Uniasselvi, em andamento" data-en="Systems Analysis and Development at Uniasselvi, in progress">ADS na Uniasselvi, em andamento</span>
-          <span aria-hidden="true">·</span>
-          <a href="../certificados/" data-pt="310 horas de formação na DIO: ver certificados" data-en="310 hours of training at DIO: see certificates">310 horas de formação na DIO: ver certificados</a>
-        </p>
-          </div>
-    <div class="hero-cena" data-globe aria-hidden="true"></div>
-  </header>
-
-  <section class="secao" id="trajetoria">
-    <div class="wrap-interno">
-      <div class="secao-cab">
-        <h2 data-pt="2026, em produção." data-en="2026, in production.">2026, em produção.</h2>
-
-      </div>
-      <div class="prosa">
-        <p data-pt="Em 2026 fundei o &lt;em&gt;KODAROS&lt;/em&gt;, um ecossistema com produtos de tecnologia e educação já rodando em produção. No mesmo ano saiu o &lt;em&gt;Garimpo&lt;/em&gt;, curadoria de ofertas com 131 itens no catálogo, que encerrei em dezembro de 2026 para focar nos agentes e nas vagas. Passei também pela seleção de sete bootcamps da DIO (Santander, Bradesco, Riachuelo, CI&amp;T, Itaú, Santander Dados e AWS com Python e IA), e cada um terminou com projeto publicado, não só com certificado." data-en="In 2026 I founded &lt;em&gt;KODAROS&lt;/em&gt;, an ecosystem with technology and education products already running in production. The same year came &lt;em&gt;Garimpo&lt;/em&gt;, an offers curation with 131 items in the catalog, which I closed in December 2026 to focus on agents and job applications. I also made it through the selection for seven DIO bootcamps (Santander, Bradesco, Riachuelo, CI&amp;T, Itaú, Santander Data and AWS with Python and AI), and each one ended with a published project, not just a certificate.">Em 2026 fundei o <em>KODAROS</em>, um ecossistema com produtos de tecnologia e educação já rodando em produção. No mesmo ano saiu o <em>Garimpo</em>, curadoria de ofertas com 131 itens no catálogo, que encerrei em dezembro de 2026 para focar nos agentes e nas vagas. Passei também pela seleção de sete bootcamps da DIO (Santander, Bradesco, Riachuelo, CI&amp;T, Itaú, Santander Dados e AWS com Python e IA), e cada um terminou com projeto publicado, não só com certificado.</p>
-        <p data-pt="Meu projeto principal hoje é o &lt;em&gt;OPIN BOT&lt;/em&gt;, meu assistente pessoal local: um daemon Node que roda na minha máquina, com interface web própria, memória em arquivos Markdown, aprovações com regras e auditoria, metas que avançam sozinhas com limites e 138 testes rápidos, 142 na suíte completa, sem nenhuma dependência npm. É a camada em volta do agente de código, e é onde eu testo na prática o que defendo sobre agentes com limites claros." data-en="My main project today is &lt;em&gt;OPIN BOT&lt;/em&gt;, my local personal assistant: a Node daemon running on my own machine, with its own web interface, memory in Markdown files, rule-based approvals with an audit log, goals that move on their own within limits and 138 fast tests, 142 in the full suite, with zero npm dependencies. It is the layer around the coding agent, and where I test in practice what I argue about agents with clear limits.">Meu projeto principal hoje é o <em>OPIN BOT</em>, meu assistente pessoal local: um daemon Node que roda na minha máquina, com interface web própria, memória em arquivos Markdown, aprovações com regras e auditoria, metas que avançam sozinhas com limites e 138 testes rápidos, 142 na suíte completa, sem nenhuma dependência npm. É a camada em volta do agente de código, e é onde eu testo na prática o que defendo sobre agentes com limites claros.</p>
-        <p data-pt="Projeto individual: desenhei a solução, orquestrei os agentes que a implementaram, revisei e mantenho o código. No portfólio, isso significa testar quando o risco pede, publicar os projetos direto do meu próprio repositório, e manter a documentação em português e inglês em dia antes de medir cada resultado." data-en="A one-person project: I design the solution, orchestrate the AI agents that implement it, review and maintain the code. On this portfolio, that means testing when the risk calls for it, deploying the projects straight from my own repository, and keeping the documentation in Portuguese and English up to date before measuring each result.">Projeto individual: desenhei a solução, orquestrei os agentes que a implementaram, revisei e mantenho o código. No portfólio, isso significa testar quando o risco pede, publicar os projetos direto do meu próprio repositório, e manter a documentação em português e inglês em dia antes de medir cada resultado.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="secao" id="competencias">
-    <div class="wrap-interno">
-      <div class="secao-cab">
-        <h2 data-pt="Nove camadas de trabalho." data-en="Nine layers of work.">Nove camadas de trabalho.</h2>
-
-      </div>
-
-      <div class="stack-grid">
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
-            <span data-pt="IA e agentes" data-en="AI &amp; agents">IA e agentes</span>
-          </h3>
-          <ul>
-            <li data-pt="Agentes de IA" data-en="AI agents">Agentes de IA</li>
-            <li data-pt="Workflows agênticos" data-en="Agentic workflows">Workflows agênticos</li>
-            <li data-pt="Arquitetura multiagente" data-en="Multi-agent architecture">Arquitetura multiagente</li>
-            <li>RAG</li>
-            <li>Spring AI</li>
-            <li data-pt="Engenharia de prompt" data-en="Prompt engineering">Engenharia de prompt</li>
-            <li>GitHub Copilot</li>
-            <li>Claude Code &amp; GPT Agents</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
-            <span data-pt="Software e backend" data-en="Software &amp; backend">Software e backend</span>
-          </h3>
-          <ul>
-            <li>Java 21</li>
-            <li>Python</li>
-            <li>TypeScript</li>
-            <li>Rust</li>
-            <li>SQL</li>
-            <li>Git</li>
-            <li>Spring Boot 3</li>
-            <li>REST</li>
-            <li data-pt="Padrões GoF" data-en="GoF patterns">Padrões GoF</li>
-            <li>JUnit</li>
-            <li>Maven</li>
-            <li>OAuth2</li>
-            <li>RBAC</li>
-            <li>SQLite</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="1.5"/><path d="M8 21h8M12 18v3"/></svg>
-            <span data-pt="Web e produto" data-en="Web &amp; product">Web e produto</span>
-          </h3>
-          <ul>
-            <li>React</li>
-            <li>Tailwind</li>
-            <li>PWA</li>
-            <li>Service Worker</li>
-            <li>SEO</li>
-            <li data-pt="Design System" data-en="Design system">Design System</li>
-            <li data-pt="Deploy estático" data-en="Static deploy">Deploy estático</li>
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 19v-6M12 19V9M16 19v-4"/></svg>
-            <span data-pt="Dados &amp; Machine Learning" data-en="Data &amp; Machine Learning">Dados &amp; Machine Learning</span>
-          </h3>
-          <ul>
-            <li>pandas</li>
-            <li>scikit-learn</li>
-            <li>XGBoost</li>
-            <li>ETL</li>
-            <li>TF-IDF</li>
-            <li>Streamlit</li>
-            <li>Excel</li>
-            <li>Power Query</li>
-            <li>Power BI</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.7-7 9-4.1-1.3-7-4.8-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8 3.4-3.6"/></svg>
-            <span data-pt="Cibersegurança" data-en="Cybersecurity">Cibersegurança</span>
-          </h3>
-          <ul>
-            <li>Pentest</li>
-            <li>CWE</li>
-            <li>MITRE ATT&amp;CK</li>
-            <li>SIEM</li>
-            <li>OWASP Top 10</li>
-            <li>Honeypot</li>
-            <li data-pt="Forense" data-en="Forensics">Forense</li>
-            <li>LGPD</li>
-            <li>AES-256</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.4"/><path d="M12 3v6.6M12 14.4V21M3 12h6.6M14.4 12H21M5.6 5.6l4.6 4.6M13.8 13.8l4.6 4.6M18.4 5.6l-4.6 4.6M10.2 13.8l-4.6 4.6"/></svg>
-            <span data-pt="Redes e infraestrutura" data-en="Networking &amp; infrastructure">Redes e infraestrutura</span>
-          </h3>
-          <ul>
-            <li>TCP/IP</li>
-            <li>VLAN &amp; trunk</li>
-            <li>OSPF</li>
-            <li>Modbus TCP</li>
-            <li>Wi-Fi / RF</li>
-            <li data-pt="Windows Server" data-en="Windows Server">Windows Server</li>
-            <li data-pt="Active Directory" data-en="Active Directory">Active Directory</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18a5 5 0 0 1 1-9.9A6.5 6.5 0 0 1 19.4 10 4.5 4.5 0 0 1 18 18H6z"/></svg>
-            <span data-pt="Cloud" data-en="Cloud">Cloud</span>
-          </h3>
-          <ul>
-            <li>Terraform</li>
-            <li>IaC</li>
-            <li>FinOps</li>
-            <li data-pt="VPC 3 camadas" data-en="3-tier VPC">VPC 3 camadas</li>
-            <li>Docker</li>
-            <li>GitHub Actions</li>
-            <li>Linux</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="1.5"/><path d="M8 21h8M12 18v3"/></svg>
-            <span data-pt="Produto e negócio" data-en="Product &amp; business">Produto e negócio</span>
-          </h3>
-          <ul>
-            <li data-pt="Análise de negócio" data-en="Business analysis">Análise de negócio</li>
-            <li>Dashboards</li>
-            <li data-pt="KPIs &amp; SLA" data-en="KPIs &amp; SLA">KPIs &amp; SLA</li>
-            <li data-pt="Helpdesk" data-en="Helpdesk">Helpdesk</li>
-          </ul>
-        </div>
-
-        <div class="stack-cell">
-          <h3>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>
-            <span data-pt="Idiomas" data-en="Languages">Idiomas</span>
-          </h3>
-          <ul>
-            <li data-pt="Português (nativo)" data-en="Portuguese (native)">Português (nativo)</li>
-            <li data-pt="Inglês (técnico e leitura)" data-en="English (technical and reading)">Inglês (técnico e leitura)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- mentoria e contato: mesmo bloco da home -->
-  <section class="bloco-id" id="contato">
-    <div class="cab secao-cab">
-      <h2 data-pt="Mentoria em agentes." data-en="Mentoring in agents.">Mentoria em agentes.</h2>
-      <p data-pt="Sessões práticas para você sair com um workflow de agentes rodando no seu projeto: escolher a ferramenta certa, montar o fluxo e revisar o que o agente entrega." data-en="Hands-on sessions so you leave with an agent workflow running in your project: choosing the right tool, assembling the flow and reviewing what the agent delivers.">Sessões práticas para você sair com um workflow de agentes rodando no seu projeto: escolher a ferramenta certa, montar o fluxo e revisar o que o agente entrega.</p>
-    </div>
-
-    <ul class="mentoria-topicos">
-      <li>
-        <strong data-pt="Escolha da stack" data-en="Choosing the stack">Escolha da stack</strong>
-        <span data-pt="Claude Code, Codex, OpenCode, Kimi Code, MiniMax Code, Hermes Agent e DeepSeek Harness: qual serve para cada tipo de tarefa, e quando o Traycer orquestra tudo." data-en="Claude Code, Codex, OpenCode, Kimi Code, MiniMax Code, Hermes Agent and DeepSeek Harness: which one fits each kind of task, and when Traycer orchestrates everything.">Claude Code, Codex, OpenCode, Kimi Code, MiniMax Code, Hermes Agent e DeepSeek Harness: qual serve para cada tipo de tarefa, e quando o Traycer orquestra tudo.</span>
-      </li>
-      <li>
-        <strong data-pt="Workflow de projeto" data-en="Project workflow">Workflow de projeto</strong>
-        <span data-pt="Do desenho ao código revisado: MCPs, skills, plugins, memória e revisão humana em cada entrega." data-en="From design to reviewed code: MCPs, skills, plugins, memory and human review at every delivery.">Do desenho ao código revisado: MCPs, skills, plugins, memória e revisão humana em cada entrega.</span>
-      </li>
-      <li>
-        <strong data-pt="Automação de tarefas" data-en="Task automation">Automação de tarefas</strong>
-        <span data-pt="Tarefas repetitivas viram rotina de agentes: coleta, análise, relatório e alerta, com você no controle." data-en="Repetitive tasks become an agent routine: collection, analysis, report and alert, with you in control.">Tarefas repetitivas viram rotina de agentes: coleta, análise, relatório e alerta, com você no controle.</span>
-      </li>
-      <li>
-        <strong data-pt="Bots e subagentes" data-en="Bots and subagents">Bots e subagentes</strong>
-        <span data-pt="Bots refinados integrados a ferramentas externas como Telegram e Discord, do rascunho à publicação." data-en="Refined bots integrated with external tools such as Telegram and Discord, from draft to publishing.">Bots refinados integrados a ferramentas externas como Telegram e Discord, do rascunho à publicação.</span>
-      </li>
-    </ul>
-
-    <div class="prosa mentoria-fecho">
-      <p data-pt="Sessões online e individuais para devs, estudantes e times pequenos: cada encontro termina com algo rodando no seu projeto. Também estou aberto a oportunidades em IA e agentes, dados, backend, cibersegurança e TI, remoto ou em Belém/PA." data-en="Online one-on-one sessions for developers, students and small teams: every session ends with something running in your project. I am also open to opportunities in AI and agents, data, backend, cybersecurity and IT, remote or in Belém, Brazil.">Sessões online e individuais para devs, estudantes e times pequenos: cada encontro termina com algo rodando no seu projeto. Também estou aberto a oportunidades em IA e agentes, dados, backend, cibersegurança e TI, remoto ou em Belém/PA.</p>
-    </div>
-
-    <div class="mentoria-acoes">
-      <a class="btn-solido" href="https://wa.me/5591986134599?text=Ol%C3%A1%2C%20Kelvin!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20mentoria%20em%20agentes.." target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn-linha" href="mailto:kelvinrebelosw@gmail.com">kelvinrebelosw@gmail.com</a>
-      <a class="btn-linha" href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn-linha" href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener" data-pt="LinkedIn" data-en="LinkedIn">LinkedIn</a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="rodape">
-  <div class="rodape-blurb">
-    <p data-pt="© 2026 Kelvin Rebelo de Oliveira" data-en="© 2026 Kelvin Rebelo de Oliveira">© 2026 Kelvin Rebelo de Oliveira</p>
-    <div class="rodape-globo" data-globe aria-hidden="true"></div>
-  </div>
-  <div>
-    <h3 data-pt="Páginas" data-en="Pages">Páginas</h3>
-    <ul>
-      <li><a href="../index.html" data-pt="Início" data-en="Home">Início</a></li>
-      <li><a href="index.html" data-pt="Sobre" data-en="About">Sobre</a></li>
-      <li><a href="../projetos/" data-pt="Projetos" data-en="Projects">Projetos</a></li>
-      <li><a href="../certificados/" data-pt="Certificados" data-en="Certificates">Certificados</a></li>
-    </ul>
-  </div>
-  <div>
-    <h3 data-pt="Contato" data-en="Contact">Contato</h3>
-    <ul class="rodape-icones">
-      <li><a href="https://www.linkedin.com/in/kelvin-oliveira-code/" target="_blank" rel="noopener" aria-label="LinkedIn de Kelvin Oliveira" data-pt-aria="LinkedIn de Kelvin Oliveira" data-en-aria="Kelvin Oliveira on LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45z"/></svg><span>LinkedIn</span></a></li>
-      <li><a href="mailto:kelvinrebelosw@gmail.com" aria-label="Enviar e-mail para Kelvin Oliveira" data-pt-aria="Enviar e-mail para Kelvin Oliveira" data-en-aria="Email Kelvin Oliveira"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6.5 9 6.5 9-6.5"/></svg><span data-pt="E-mail" data-en="Email">E-mail</span></a></li>
-      <li><a href="https://wa.me/5591986134599" target="_blank" rel="noopener" aria-label="WhatsApp de Kelvin Oliveira" data-pt-aria="WhatsApp de Kelvin Oliveira" data-en-aria="Kelvin Oliveira on WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.86 9.86 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.045-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg><span>WhatsApp</span></a></li>
-      <li><a href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener" aria-label="GitHub de Kelvin Oliveira" data-pt-aria="GitHub de Kelvin Oliveira" data-en-aria="Kelvin Oliveira on GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5C5.7.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.6-3.9-1.6-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.6 18.3.5 12 .5z"/></svg><span>GitHub</span></a></li>
-    </ul>
-  </div>
-</footer>
-
-<script src="../js/planeta.js" defer></script>
-<script src="../js/fundo.js" defer></script>
-<script src="../js/efeitos.js" defer></script>
-<script src="../js/i18n.js"></script>
-<script src="../js/strip.js"></script>
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ko-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/portfolio/assets/index-Oor-wSKN.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-B6s-1HDD.css">
+  <link rel="alternate" hreflang="pt-BR" href="https://kelvinoliveiracode.github.io/portfolio/sobre/" /><link rel="alternate" hreflang="en" href="https://kelvinoliveiracode.github.io/portfolio/sobre/?lang=en" /><link rel="alternate" hreflang="x-default" href="https://kelvinoliveiracode.github.io/portfolio/sobre/" /></head>
+  <body>
+    <div id="root"></div><noscript><main><h1>Sobre: Kelvin Oliveira</h1><p>Formação, metodologia de engenharia e trajetória de Kelvin Oliveira em inteligência artificial e automação.</p><p><a href="/portfolio/">Kelvin Oliveira</a> · <a href="/portfolio/projetos/">Projetos</a> · <a href="/portfolio/certificados/">Certificados</a> · <a href="/portfolio/sobre/">Sobre</a></p></main></noscript>
+  </body>
 </html>

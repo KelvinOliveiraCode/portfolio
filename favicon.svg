@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="6" fill="#0B0B0D"/>
+  <!-- Ordered dither corner flecks -->
+  <rect x="4" y="4" width="3" height="3" fill="#8E244D"/>
+  <rect x="25" y="25" width="3" height="3" fill="#8E244D"/>
+  <rect x="25" y="4" width="3" height="3" fill="#C8102E"/>
+  <!-- Pixelated sphere mark in bone, crimson, orange, amber -->
+  <rect x="12" y="6" width="8" height="3" fill="#F06414"/>
+  <rect x="9" y="9" width="3" height="3" fill="#F5A623"/>
+  <rect x="12" y="9" width="8" height="3" fill="#F2F0EB"/>
+  <rect x="20" y="9" width="3" height="3" fill="#E62E1B"/>
+  <rect x="6" y="12" width="3" height="8" fill="#F2F0EB"/>
+  <rect x="9" y="12" width="6" height="6" fill="#F2F0EB"/>
+  <rect x="15" y="12" width="5" height="3" fill="#C8102E"/>
+  <rect x="20" y="12" width="3" height="3" fill="#F2F0EB"/>
+  <rect x="23" y="12" width="3" height="8" fill="#C8102E"/>
+  <rect x="15" y="15" width="3" height="3" fill="#F2F0EB"/>
+  <rect x="18" y="15" width="5" height="5" fill="#C8102E"/>
+  <rect x="9" y="18" width="3" height="5" fill="#F2F0EB"/>
+  <rect x="12" y="18" width="3" height="3" fill="#C8102E"/>
+  <rect x="15" y="18" width="3" height="5" fill="#E62E1B"/>
+  <rect x="12" y="21" width="8" height="5" fill="#C8102E"/>
+  <rect x="20" y="20" width="3" height="3" fill="#8E244D"/>
+  <!-- Tiny Ananindeua amber pixel -->
+  <rect x="13" y="13" width="2" height="2" fill="#F5A623"/>
+</svg>
