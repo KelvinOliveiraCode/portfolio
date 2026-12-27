@@ -1,6 +1,6 @@
 {
- "verifiedAt": "2026-11-01",
- "source": "cada URL abaixo foi testada com HTTP 200 em 2026-11-01; a entrada do SelfEvoPI foi conferida em 2026-11-23. A lista sai de uma varredura nos repositórios públicos (kelvinoliveiracode.github.io/<repo>/)",
+ "verifiedAt": "2026-12-27",
+ "source": "cada URL abaixo foi testada e respondeu em 2026-12-27 (GitHub Pages e Vercel). A lista reúne as páginas publicadas dos repositórios; o contador da home é o tamanho desta lista",
  "pages": [
   {
    "repo": "chopp-gourmet",
@@ -19,6 +19,10 @@
    "url": "https://kelvinoliveiracode.github.io/esquematicoedu/"
   },
   {
+   "repo": "evolith-site",
+   "url": "https://evolith-roan.vercel.app/"
+  },
+  {
    "repo": "garimpo",
    "url": "https://kelvinoliveiracode.github.io/garimpo/"
   },
@@ -31,12 +35,12 @@
    "url": "https://kelvinoliveiracode.github.io/kodaros-ferramentas/"
   },
   {
-   "repo": "kodaros-landing",
-   "url": "https://kelvinoliveiracode.github.io/kodaros-landing/"
+   "repo": "kodaros-mostruario",
+   "url": "https://kodarosmostruario.vercel.app/"
   },
   {
-   "repo": "kodaros-mostruario",
-   "url": "https://kelvinoliveiracode.github.io/kodaros-mostruario/"
+   "repo": "kodaros-site",
+   "url": "https://kodaroslanding.vercel.app/"
   },
   {
    "repo": "modelos-de-sites",

@@ -17,11 +17,12 @@ Em produção (versão v2). Publicado em <https://kelvinoliveiracode.github.io/p
 ## Funcionalidades
 
 - 6 páginas: Home, Projetos (arquivo completo), casos de estudo (`/projetos/<slug>/`), Sobre, Certificados e 404.
+- **OPIN BOT**: projeto principal, primeiro card dos projetos principais, seção própria na home e caso de estudo em `/projetos/opin-bot/` (assistente pessoal local, 117 testes, zero dependências npm).
 - **SelfEvoPI**: seção própria na home, com a wordmark do projeto, os números medidos e o link para o repositório.
 - **Explorador em árvore do GitHub** na home, com números rastreados a uma fonte.
 - **Filtro por área e busca** na página de projetos.
-- **11 casos de estudo** gerados por `scripts/gen-case-pages.mjs`.
-- **5 certificados DIO** com link de verificação.
+- **12 casos de estudo** gerados por `scripts/gen-case-pages.mjs`.
+- **7 bootcamps DIO** (310h) com certificados e link de verificação.
 - **i18n PT/EN** (`data/i18n.json`).
 - Direção visual: preto e branco sem acento cromático, planeta de Terra em pontos (canvas 2D) no hero, movimento opcional que respeita `prefers-reduced-motion`, contraste mínimo 4,5:1.
 
@@ -58,7 +59,7 @@ portfolio/
 ├── css/                 # tokens, site, páginas, index
 ├── js/                  # home, efeitos, i18n, tree, strip, arquivo, planeta
 ├── data/
-│   ├── repos.json       # snapshot público (115 repos)
+│   ├── repos.json       # snapshot público (118 repos)
 │   ├── destaques.json   # textos dos casos de estudo
 │   ├── live-pages.json  # páginas publicadas verificadas
 │   ├── areas.json · i18n.json

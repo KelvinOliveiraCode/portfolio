@@ -26,9 +26,14 @@
   function get(url) {
     return fetch(url).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
   }
-  function estaNoAr(nome) {
-    return !!(LIVE && LIVE.pages && LIVE.pages.some(function (p) { return p.repo === nome; }));
+  function urlNoAr(nome) {
+    if (!LIVE || !LIVE.pages) return null;
+    for (var i = 0; i < LIVE.pages.length; i++) {
+      if (LIVE.pages[i].repo === nome) return LIVE.pages[i].url;
+    }
+    return null;
   }
+  function estaNoAr(nome) { return !!urlNoAr(nome); }
   function formatKb(kb) { return kb >= 1024 ? (kb / 1024).toFixed(1) + ' MB' : kb + ' KB'; }
   function semTravessao(s) {
     return String(s || '').replace(/\s*\u2014\s*/, ': ').replace(/\s*\u2014\s*/g, ', ');
@@ -204,7 +209,8 @@
       desc = semTravessao(repo.description || DICT.arvore.semDescricao);
       pilha = [repo.language].filter(Boolean).concat((AREAS[nome] || []).map(function (a) { return DICT.areasNomes[a] || a; }));
       links.push({ href: 'https://github.com/KelvinOliveiraCode/' + repo.name, texto: DICT.arvore.abrirNoGithub });
-      if (estaNoAr(repo.name)) links.push({ href: 'https://kelvinoliveiracode.github.io/' + repo.name + '/', texto: DICT.arvore.paginaNoAr });
+      var urlLive = urlNoAr(repo.name);
+      if (urlLive) links.push({ href: urlLive, texto: DICT.arvore.paginaNoAr });
     }
 
     painel.querySelector('.t').textContent = titulo;
